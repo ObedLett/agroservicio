@@ -4,6 +4,7 @@ Aplicación web para un agroservicio (venta de insumos agrícolas, fertilizantes
 
 ## Propósito
 
+
 Digitalizar la atención de un agroservicio:
 
 * Que los clientes consulten el catálogo, comparen presentaciones y soliciten una cotización sin tener que llamar o visitar el local.
